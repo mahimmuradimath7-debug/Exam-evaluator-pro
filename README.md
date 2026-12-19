@@ -18,6 +18,20 @@ Scan/PDF -> text (PDF text layer, or vision model for handwriting)
          -> teacher confirms/overrides (reason required) -> audit log -> results, CSV, analytics
 ```
 
+## Screenshots
+
+### Exams dashboard
+![Exams dashboard](docs/screenshots/01-exams-dashboard.png)
+
+### VTU 5-module exam builder (100 marks)
+![VTU 5-module exam builder](docs/screenshots/02-vtu-exam-builder.png)
+
+### Split-pane script review & evidence check
+![Split-pane script review](docs/screenshots/04-script-review.png)
+
+### Exam analytics & AI-vs-teacher agreement
+![Exam analytics](docs/screenshots/03-exam-analytics.png)
+
 ## Run it
 
 ### Option A: no Docker (fastest)

@@ -1,0 +1,17 @@
+[
+  {"question": {"qtype": "mcq", "max_marks": 1, "mcq_key": "B"},
+   "answers": [{"text": "B", "human_marks": 1}, {"text": "Answer: C", "human_marks": 0}, {"text": "(b)", "human_marks": 1}]},
+  {"question": {"qtype": "numerical", "max_marks": 5,
+                "final_answer": {"value": 12.5, "tolerance_pct": 1, "unit": "mA"},
+                "rubric": [{"id": "s", "description": "Applies Ohm's law", "marks": 2, "kind": "step", "keywords": ["V/R"]},
+                           {"id": "f", "description": "Final value", "marks": 2, "kind": "final_answer"},
+                           {"id": "u", "description": "Unit", "marks": 1, "kind": "unit"}]},
+   "answers": [{"text": "I = V/R = 5/400 = 12.5 mA", "human_marks": 5},
+               {"text": "I = V/R = 5/200 = 25 mA", "human_marks": 3}]},
+  {"question": {"qtype": "theory", "max_marks": 4, "prompt": "Explain BJT as a switch.",
+                "model_answer": "Cut-off: both junctions reverse biased, switch OFF. Saturation: both forward biased, switch ON.",
+                "rubric": [{"id": "a", "description": "Cut-off region", "marks": 2, "keywords": ["cut-off", "reverse biased"]},
+                           {"id": "b", "description": "Saturation region", "marks": 2, "keywords": ["saturation", "forward biased"]}]},
+   "answers": [{"text": "In cut-off both junctions are reverse biased so the switch is OFF. In saturation both are forward biased so it is ON.", "human_marks": 4},
+               {"text": "A transistor can switch things on and off.", "human_marks": 0.5}]}
+]
